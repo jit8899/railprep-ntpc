@@ -1,0 +1,26 @@
+{
+  "name": "railprep-ntpc",
+  "version": "1.0.0",
+  "description": "Hindi-first study dashboard for RRB NTPC Graduate CBT-1 and CBT-2.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck && node tests/tests.mjs && npm run build && node tests/verify-gas.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.31.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.28.0",
+    "typescript": "5.9.3"
+  }
+}
